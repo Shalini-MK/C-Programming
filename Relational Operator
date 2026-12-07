@@ -1,0 +1,30 @@
+#include <stdio.h>
+int main()
+{
+    int a,b;
+    
+    printf("Enter A value: ");
+    scanf("%d",&a);
+    printf("Enter B value: ");
+    scanf("%d",&b);
+
+    printf("\nA > B:%d",a > b);
+    printf("\nA < B:%d",a < b);
+    printf("\nA == B:%d",a == b);
+    printf("\nA != B:%d",a != b);
+    printf("\nA >= B:%d",a >= b);
+    printf("\nA <= B:%d",a <= b);
+    
+    return 0;
+}
+
+Output:
+Enter A value: 10
+Enter B value: 5
+
+A > B:1
+A < B:0
+A == B:0
+A != B:1
+A >= B:1
+A <= B:0
